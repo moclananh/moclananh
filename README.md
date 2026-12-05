@@ -1,9 +1,9 @@
-<h1 align="center">Hallo👋, I'm Hoai Thanh from <img alt="vn" width="35" src="https://upload.wikimedia.org/wikipedia/commons/0/07/Flag_of_Vietnam-Animated.gif"></h1>
-<h3 align="center">Back-end Developer</h3>
-<i align="center">Possess over 3+ years of experience in software development, specializing in back-end development 
+<h1 align="center">Hello👋, I'm ThanhTH from <img alt="vn" width="35" src="https://upload.wikimedia.org/wikipedia/commons/0/07/Flag_of_Vietnam-Animated.gif"></h1>
+<h3 align="center">Full-stack Engineer</h3>
+<i align="center">Possess over 2+ years of experience in software development, specializing in back-end development 
 with .NET technologies (C#, ASP.NET Core, Entity Framework) and solid expertise in object-oriented 
 design and performance optimization. Skilled in version control systems (Git), database management (SQL 
-Server, MongoDB), and cloud deployment (Azure). Proficient with tools like Visual Studio, VSCode, and 
+Server, MongoDB), and cloud deployment (Azure), AWS. Proficient with tools like Visual Studio, VSCode, and 
 Docker for application development. Demonstrated ability to work effectively in Agile environments, 
 delivering high-quality solutions with attention to detail. Strong communicator and a collaborative team 
 player, always eager to adopt new technologies and practices</i>
